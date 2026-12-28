@@ -1,5 +1,5 @@
-version=2.36
-file=Petak_Setup_2_36.exe
-size=514221
-sha256=618505CD2B6DCE4D04C113A0166DCD752861600B38FC91F10E94FFCBB842247A
-notes=Ուղղվեց ակտիվացման ստուգումը Windows-ի վրա. կոդով ակտիվացումն այժմ աշխատում է։
+version=2.37
+file=Petak_Setup_2_37.exe
+size=514237
+sha256=6444FA8A3CFC15FEE6F5663B2D1B27AB7E7F1C967D72B361C477B4FDF56ED9F4
+notes=Ուղղվեց ակտիվացումը. սերվերի ստորագրությունն այժմ ճիշտ է կարդացվում, կոդով ակտիվացումն աշխատում է։
